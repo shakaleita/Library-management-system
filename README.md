@@ -1,5 +1,11 @@
 # Library Management System
 
+<!-- DS9-discovery -->
+**Library management system in C# — source code, local demo and automated tests.**
+
+Book circulation, borrowing, returns, due dates and overdue book reporting. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **A library copy can belong to only one active loan.**
 
